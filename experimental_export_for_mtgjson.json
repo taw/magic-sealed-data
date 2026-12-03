@@ -237832,6 +237832,70 @@
         "SLD"
       ]
     },
+    "bonus-allies-and-enemies-of-eternia": {
+      "name": "SLD Allies and Enemies of Eternia Bonus",
+      "languages": [
+        "en",
+        "it",
+        "jp",
+        "sp"
+      ],
+      "boosters": [
+        {
+          "weight": 1,
+          "contents": {
+            "bonus": 1
+          }
+        }
+      ],
+      "boostersTotalWeight": 1,
+      "sheets": {
+        "bonus": {
+          "cards": {
+            "0f008c13-5c44-5c65-8c58-50489880c951": 1,
+            "6fbf0e23-3827-5a03-aa79-54bfc6ef9ac4": 1,
+            "a64ab925-2a50-53d8-8e16-4e938bb9d1f3": 1
+          },
+          "foil": false,
+          "totalWeight": 3
+        }
+      },
+      "sourceSetCodes": [
+        "SLD"
+      ]
+    },
+    "bonus-allies-and-enemies-of-eternia-foil": {
+      "name": "SLD Allies and Enemies of Eternia Foil Bonus",
+      "languages": [
+        "en",
+        "it",
+        "jp",
+        "sp"
+      ],
+      "boosters": [
+        {
+          "weight": 1,
+          "contents": {
+            "bonus": 1
+          }
+        }
+      ],
+      "boostersTotalWeight": 1,
+      "sheets": {
+        "bonus": {
+          "cards": {
+            "0f008c13-5c44-5c65-8c58-50489880c951": 1,
+            "6fbf0e23-3827-5a03-aa79-54bfc6ef9ac4": 1,
+            "a64ab925-2a50-53d8-8e16-4e938bb9d1f3": 1
+          },
+          "foil": true,
+          "totalWeight": 3
+        }
+      },
+      "sourceSetCodes": [
+        "SLD"
+      ]
+    },
     "bonus-animar-and-friends": {
       "name": "SLD Animar and Friends Bonus",
       "languages": [
@@ -242682,6 +242746,40 @@
         "SLD"
       ]
     },
+    "bonus-oddlands": {
+      "name": "SLD The Oddlands Bonus",
+      "languages": [
+        "en",
+        "it",
+        "jp",
+        "sp"
+      ],
+      "boosters": [
+        {
+          "weight": 1,
+          "contents": {
+            "bonus": 1
+          }
+        }
+      ],
+      "boostersTotalWeight": 1,
+      "sheets": {
+        "bonus": {
+          "cards": {
+            "6e0db313-d62d-5b63-b6ba-4d72e9151740": 49,
+            "76c34693-3014-51d3-ad82-05318de5ae30": 49,
+            "c67b618c-cbeb-51ed-a59b-32c28af00868": 4,
+            "e665b2b6-41f2-51ff-949b-94e0c5c15fc8": 49,
+            "eed8437a-3f97-588b-80ee-ba82a4494f5c": 49
+          },
+          "foil": true,
+          "totalWeight": 200
+        }
+      },
+      "sourceSetCodes": [
+        "SLD"
+      ]
+    },
     "bonus-oishii-tokens": {
       "name": "SLD Oishii Tokens Bonus",
       "languages": [
@@ -243521,6 +243619,38 @@
           },
           "foil": true,
           "totalWeight": 5
+        }
+      },
+      "sourceSetCodes": [
+        "SLD"
+      ]
+    },
+    "bonus-secret-gallery-atlanta": {
+      "name": "SLD Secret Gallery Atlanta Bonus",
+      "languages": [
+        "en",
+        "it",
+        "jp",
+        "sp"
+      ],
+      "boosters": [
+        {
+          "weight": 1,
+          "contents": {
+            "bonus": 1
+          }
+        }
+      ],
+      "boostersTotalWeight": 1,
+      "sheets": {
+        "bonus": {
+          "cards": {
+            "72d9ef75-4d9e-50a6-a951-f956b7b73332": 1,
+            "7515471c-a1de-51da-8361-5d42d5be7ec8": 1,
+            "f551dff1-a395-5bb6-b072-39f65792b926": 1
+          },
+          "foil": true,
+          "totalWeight": 3
         }
       },
       "sourceSetCodes": [

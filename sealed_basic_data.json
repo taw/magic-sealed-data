@@ -236427,6 +236427,72 @@
     ]
   },
   {
+    "name": "SLD Allies and Enemies of Eternia Bonus",
+    "code": "sld-bonus-allies-and-enemies-of-eternia",
+    "languages": [
+      "en",
+      "it",
+      "jp",
+      "sp"
+    ],
+    "set_code": "sld",
+    "set_name": "Secret Lair Drop",
+    "boosters": [
+      {
+        "sheets": {
+          "bonus": 1
+        },
+        "weight": 1
+      }
+    ],
+    "sheets": {
+      "bonus": {
+        "total_weight": 3,
+        "cards": {
+          "sld:7184": 1,
+          "sld:7185": 1,
+          "sld:7186": 1
+        }
+      }
+    },
+    "source_set_codes": [
+      "sld"
+    ]
+  },
+  {
+    "name": "SLD Allies and Enemies of Eternia Foil Bonus",
+    "code": "sld-bonus-allies-and-enemies-of-eternia-foil",
+    "languages": [
+      "en",
+      "it",
+      "jp",
+      "sp"
+    ],
+    "set_code": "sld",
+    "set_name": "Secret Lair Drop",
+    "boosters": [
+      {
+        "sheets": {
+          "bonus": 1
+        },
+        "weight": 1
+      }
+    ],
+    "sheets": {
+      "bonus": {
+        "total_weight": 3,
+        "cards": {
+          "sld:7184:foil": 1,
+          "sld:7185:foil": 1,
+          "sld:7186:foil": 1
+        }
+      }
+    },
+    "source_set_codes": [
+      "sld"
+    ]
+  },
+  {
     "name": "SLD Animar and Friends Bonus",
     "code": "sld-bonus-animar-and-friends",
     "languages": [
@@ -241389,6 +241455,41 @@
     ]
   },
   {
+    "name": "SLD The Oddlands Bonus",
+    "code": "sld-bonus-oddlands",
+    "languages": [
+      "en",
+      "it",
+      "jp",
+      "sp"
+    ],
+    "set_code": "sld",
+    "set_name": "Secret Lair Drop",
+    "boosters": [
+      {
+        "sheets": {
+          "bonus": 1
+        },
+        "weight": 1
+      }
+    ],
+    "sheets": {
+      "bonus": {
+        "total_weight": 200,
+        "cards": {
+          "sld:817:foil": 4,
+          "sld:834:foil": 49,
+          "sld:851:foil": 49,
+          "sld:853:foil": 49,
+          "sld:857:foil": 49
+        }
+      }
+    },
+    "source_set_codes": [
+      "sld"
+    ]
+  },
+  {
     "name": "SLD Oishii Tokens Bonus",
     "code": "sld-bonus-oishii-tokens",
     "languages": [
@@ -242247,6 +242348,39 @@
           "sld:605:foil": 1,
           "sld:606:foil": 1,
           "sld:607:foil": 1
+        }
+      }
+    },
+    "source_set_codes": [
+      "sld"
+    ]
+  },
+  {
+    "name": "SLD Secret Gallery Atlanta Bonus",
+    "code": "sld-bonus-secret-gallery-atlanta",
+    "languages": [
+      "en",
+      "it",
+      "jp",
+      "sp"
+    ],
+    "set_code": "sld",
+    "set_name": "Secret Lair Drop",
+    "boosters": [
+      {
+        "sheets": {
+          "bonus": 1
+        },
+        "weight": 1
+      }
+    ],
+    "sheets": {
+      "bonus": {
+        "total_weight": 3,
+        "cards": {
+          "sld:7151:foil": 1,
+          "sld:7154:foil": 1,
+          "sld:7156:foil": 1
         }
       }
     },
