@@ -12433,7 +12433,7 @@
         ]
       },
       "foil": {
-        "total_weight": 5050,
+        "total_weight": 5075,
         "cards": [
           {
             "set": "trk",
@@ -14506,6 +14506,41 @@
             "weight": 4,
             "foil": true,
             "uuid": "a3bb8103-05a2-5341-b965-d6c7b4ba2d59"
+          },
+          {
+            "set": "trk",
+            "number": "327",
+            "weight": 5,
+            "foil": true,
+            "uuid": "bfc101a8-25e5-5ca3-bd52-4fe3d32d80a4"
+          },
+          {
+            "set": "trk",
+            "number": "328",
+            "weight": 5,
+            "foil": true,
+            "uuid": "f94cea6e-94cb-5bd5-a4ea-c56401ee8a75"
+          },
+          {
+            "set": "trk",
+            "number": "329",
+            "weight": 5,
+            "foil": true,
+            "uuid": "17d5e5d6-bd20-5dea-a599-5bc0a8440719"
+          },
+          {
+            "set": "trk",
+            "number": "330",
+            "weight": 5,
+            "foil": true,
+            "uuid": "73fbec78-6f9b-5c3d-8820-e3c70afb9d0e"
+          },
+          {
+            "set": "trk",
+            "number": "331",
+            "weight": 5,
+            "foil": true,
+            "uuid": "612e8517-20d9-5830-8410-a8c5f6d24962"
           },
           {
             "set": "trk",
@@ -16754,13 +16789,6 @@
           },
           {
             "set": "plst",
-            "number": "A25-26",
-            "weight": 1,
-            "foil": false,
-            "uuid": "710cc07f-c489-53b8-a94b-648d25282ffd"
-          },
-          {
-            "set": "plst",
             "number": "A25-30",
             "weight": 1,
             "foil": false,
@@ -17766,6 +17794,13 @@
             "weight": 1,
             "foil": false,
             "uuid": "dd7ffd5d-92bd-58d0-b966-45d18de54910"
+          },
+          {
+            "set": "plst",
+            "number": "J25-231",
+            "weight": 1,
+            "foil": false,
+            "uuid": "92b7f6f2-98d5-5d4e-8726-6bbe39b9f72c"
           },
           {
             "set": "plst",
@@ -30609,10 +30644,10 @@
           },
           {
             "set": "plst",
-            "number": "KHM-305",
+            "number": "KHM-70",
             "weight": 1,
             "foil": false,
-            "uuid": "0c5f694f-ad8b-53f0-b59b-d5dc9461fe29"
+            "uuid": "7d8c81ce-d7e8-5702-8dec-985241efaa59"
           },
           {
             "set": "plst",
@@ -136227,7 +136262,8 @@
     "boosters": [
       {
         "sheets": {
-          "promo": 2
+          "promo": 2,
+          "bonus": 1
         },
         "weight": 1
       }
@@ -136236,6 +136272,13 @@
       "promo": {
         "total_weight": 10,
         "cards": [
+          {
+            "set": "fra",
+            "number": "438",
+            "weight": 1,
+            "foil": true,
+            "uuid": "02a7efdc-5936-5579-ab7c-5d66387aded5"
+          },
           {
             "set": "fra",
             "number": "439",
@@ -136256,13 +136299,6 @@
             "weight": 1,
             "foil": true,
             "uuid": "ad5acf4c-b311-5ee4-96a1-339f99f3427e"
-          },
-          {
-            "set": "fra",
-            "number": "442",
-            "weight": 1,
-            "foil": true,
-            "uuid": "b0839a8f-7682-51ab-a06c-6e40017756a7"
           },
           {
             "set": "fra",
@@ -136307,10 +136343,30 @@
             "uuid": "b8dc7d95-ff7f-5f1b-aa4b-a757765081ec"
           }
         ]
+      },
+      "bonus": {
+        "total_weight": 10,
+        "cards": [
+          {
+            "set": "fra",
+            "number": "442",
+            "weight": 9,
+            "foil": true,
+            "uuid": "b0839a8f-7682-51ab-a06c-6e40017756a7"
+          },
+          {
+            "set": "sld",
+            "number": "8500",
+            "weight": 1,
+            "foil": true,
+            "uuid": "08ae8b9c-cba1-5e82-8f4a-025ee60fd822"
+          }
+        ]
       }
     },
     "source_set_codes": [
-      "fra"
+      "fra",
+      "sld"
     ]
   },
   {
@@ -136327,7 +136383,8 @@
           "common": 3,
           "uncommon": 2,
           "wildcard": 1,
-          "rare_mythic": 1
+          "rare_mythic": 1,
+          "bonus": 1
         },
         "weight": 1
       }
@@ -141432,6 +141489,130 @@
             "weight": 2,
             "foil": false,
             "uuid": "5a1dfbb0-2264-5ca6-8a27-8377327034d1"
+          }
+        ]
+      },
+      "bonus": {
+        "total_weight": 481,
+        "cards": [
+          {
+            "set": "slz",
+            "number": "364",
+            "weight": 30,
+            "foil": false,
+            "uuid": "dee7a55d-8532-55d9-b402-9b3a8623ea2a"
+          },
+          {
+            "set": "slz",
+            "number": "365",
+            "weight": 30,
+            "foil": false,
+            "uuid": "0c916375-0003-59d1-ae3e-3609d931d485"
+          },
+          {
+            "set": "slz",
+            "number": "366",
+            "weight": 30,
+            "foil": false,
+            "uuid": "07cd3f8b-d51e-58a6-91fe-12bac9dc1bf8"
+          },
+          {
+            "set": "slz",
+            "number": "367",
+            "weight": 30,
+            "foil": false,
+            "uuid": "d1ec7679-7189-57ec-bd80-19c0e76c0c7b"
+          },
+          {
+            "set": "slz",
+            "number": "368",
+            "weight": 30,
+            "foil": false,
+            "uuid": "411fef83-a4b6-58f8-9c45-9fd97d263eed"
+          },
+          {
+            "set": "slz",
+            "number": "369",
+            "weight": 30,
+            "foil": false,
+            "uuid": "0f4c2739-0f93-59a0-bf1e-c9495d770138"
+          },
+          {
+            "set": "slz",
+            "number": "370",
+            "weight": 30,
+            "foil": false,
+            "uuid": "d029edb1-b1f0-55c8-8d01-c672e45bba67"
+          },
+          {
+            "set": "slz",
+            "number": "371",
+            "weight": 30,
+            "foil": false,
+            "uuid": "fd122a18-ba28-5ca1-9608-ccff10b97039"
+          },
+          {
+            "set": "slz",
+            "number": "372",
+            "weight": 30,
+            "foil": false,
+            "uuid": "139dcb68-9e3a-5f4f-9010-23d7dd74c5ce"
+          },
+          {
+            "set": "slz",
+            "number": "373",
+            "weight": 30,
+            "foil": false,
+            "uuid": "5ee192ce-7dce-595f-805b-00014df07db3"
+          },
+          {
+            "set": "slz",
+            "number": "374",
+            "weight": 30,
+            "foil": false,
+            "uuid": "ff40a537-a118-5c25-8eec-b6357be7f76b"
+          },
+          {
+            "set": "slz",
+            "number": "375",
+            "weight": 30,
+            "foil": false,
+            "uuid": "c79ed735-b717-56bb-a51b-5facd46859ea"
+          },
+          {
+            "set": "slz",
+            "number": "376",
+            "weight": 30,
+            "foil": false,
+            "uuid": "9f2c6dad-5d00-5ee1-9152-21580ac60de1"
+          },
+          {
+            "set": "slz",
+            "number": "377",
+            "weight": 30,
+            "foil": false,
+            "uuid": "0a57e4f0-ec6d-5bcc-a17b-cdbe74cb65d3"
+          },
+          {
+            "set": "slz",
+            "number": "378",
+            "weight": 30,
+            "foil": false,
+            "uuid": "4a5d1c01-c79d-5338-bc11-e2c78ed306ee"
+          },
+          {
+            "set": "slz",
+            "number": "379",
+            "weight": 30,
+            "foil": false,
+            "uuid": "8bada472-d9ab-564a-adc9-962244ed755b"
+          },
+          {
+            "set": "slz",
+            "number": "380",
+            "weight": 1,
+            "foil": false,
+            "uuid": "a8e29db5-67cd-5716-ba55-34d0af6bedee"
           }
         ]
       }
@@ -1016728,7 +1016909,7 @@
         ]
       },
       "the_list": {
-        "total_weight": 1044,
+        "total_weight": 2088,
         "cards": [
           {
             "set": "ala",
@@ -1016740,462 +1016921,469 @@
           {
             "set": "plst",
             "number": "A25-122",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "606813e6-e3d4-53a3-aaa0-dcd53eed4efa"
           },
           {
             "set": "plst",
             "number": "A25-181",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "32a24225-e47d-5292-b62d-bcf6d69c4759"
           },
           {
             "set": "plst",
             "number": "AER-191",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "614d875e-789c-5457-8f39-5a7273b1b04e"
           },
           {
             "set": "plst",
             "number": "AKH-2",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "aad7341d-b423-518b-ac03-a55e056ce807"
           },
           {
             "set": "plst",
-            "number": "BBD-73",
+            "number": "ALA-250",
             "weight": 9,
+            "foil": false,
+            "uuid": "fe2bf344-def1-578d-bc0e-2d919be53071"
+          },
+          {
+            "set": "plst",
+            "number": "BBD-73",
+            "weight": 18,
             "foil": false,
             "uuid": "21060ca6-5892-5a22-a32a-f516e396ffe8"
           },
           {
             "set": "plst",
             "number": "C15-235",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "20de57fb-3868-59fe-96e0-7ac524c31f3d"
           },
           {
             "set": "plst",
             "number": "C15-58",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "4685ac2f-d6c9-5631-bb09-a9fd86ec7a2e"
           },
           {
             "set": "plst",
             "number": "C17-168",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "4d659acb-3da2-5f14-9d52-ce65dfb71ef7"
           },
           {
             "set": "plst",
             "number": "C17-34",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "78430eff-e0fa-50e4-a043-331946f37198"
           },
           {
             "set": "plst",
             "number": "C17-49",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "893e3ba7-460a-5616-85d6-0015e2135ee5"
           },
           {
             "set": "plst",
             "number": "C18-54",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "5a1c053e-2039-522b-8993-8532f482da2c"
           },
           {
             "set": "plst",
             "number": "C21-221",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "d3b97263-e737-5cfb-91f7-c890dc2e0213"
           },
           {
             "set": "plst",
             "number": "C21-57",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "c2763259-d8c8-57c3-85ba-8b91dbf9757c"
           },
           {
             "set": "plst",
             "number": "CMA-190",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "10e1c43f-af6d-5c09-8749-eb8d9a0dfe6c"
           },
           {
             "set": "plst",
             "number": "DDN-58",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "ceb8fa87-28f1-5f20-8f64-51aca4e5d203"
           },
           {
             "set": "plst",
             "number": "DDQ-4",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "6fa551b7-3d54-5083-aaef-ed4b433ced41"
           },
           {
             "set": "plst",
             "number": "DDS-13",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "f0991566-a250-59d0-87de-118a3004ae83"
           },
           {
             "set": "plst",
             "number": "DOM-68",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "557a249e-085f-5726-833d-b7c2a5db449a"
           },
           {
             "set": "plst",
             "number": "DTK-120",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "03f16493-a9d8-5652-abfa-62561324cc73"
           },
           {
             "set": "plst",
             "number": "DTK-70",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "73de5c55-61a9-52ad-ad7f-1f37545ae1aa"
           },
           {
             "set": "plst",
             "number": "ELD-198",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "2541d8bb-b757-5456-aecb-6f7128e1b1cb"
           },
           {
             "set": "plst",
             "number": "ELD-54",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "52eec367-4365-5e37-84be-ee1da5ffaa29"
           },
           {
             "set": "plst",
             "number": "EMA-112",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "cf62da53-d46c-59ef-ad27-2fb6cdf8f3cf"
           },
           {
             "set": "plst",
             "number": "EMA-198",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "cc6e5d7f-f19b-5a4a-88fe-c90e4a79a61c"
           },
           {
             "set": "plst",
             "number": "EMA-232",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "a8392195-ab57-51fa-ad1b-fbf1d3d04bb7"
           },
           {
             "set": "plst",
             "number": "EMN-183",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "565570ab-fac6-52ed-9a91-dea14021804c"
           },
           {
             "set": "plst",
             "number": "EMN-40",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "755de621-bfe7-5e76-b8cc-0073d645c5d7"
           },
           {
             "set": "plst",
             "number": "GK1-57",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "3eb3be5c-5b82-5ad5-8987-d7e256b4e922"
           },
           {
             "set": "plst",
             "number": "IMA-101",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "874bedee-36d8-593a-9dc8-8ca803fca9ee"
           },
           {
             "set": "plst",
             "number": "IMA-152",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "dadf44db-575b-5b99-9f29-2b256126a9fa"
           },
           {
             "set": "plst",
             "number": "IMA-172",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "3fe35a32-8851-5938-a3c6-676d8360f7d3"
           },
           {
             "set": "plst",
             "number": "JMP-18",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "4532a26b-9fa4-5c5f-898b-19730e3cda89"
           },
           {
             "set": "plst",
             "number": "JMP-231",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "b0ebc610-8d44-5585-a300-4befa6d01c9d"
           },
           {
             "set": "plst",
             "number": "M19-208",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "e5bc6cb3-f2fb-5d4b-8723-2e1d1dbace17"
           },
           {
             "set": "plst",
             "number": "M19-247",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "b4521634-1602-5bf4-8757-5b01e947bf96"
           },
           {
             "set": "plst",
             "number": "M19-79",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "888d7120-2aad-5775-9143-b62f859f48e8"
           },
           {
             "set": "plst",
             "number": "M20-94",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "4110fb53-0459-5517-aa3a-53788d335ec5"
           },
           {
             "set": "plst",
             "number": "M21-32",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "ac6f8bd9-38d0-56dc-82b1-e4212df497c5"
           },
           {
             "set": "plst",
             "number": "M21-38",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "ededff3c-29a2-564d-b27b-0e2101959338"
           },
           {
             "set": "plst",
             "number": "MH2-186",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "e305a952-fea9-5c5b-acf6-33210843b2d9"
           },
           {
             "set": "plst",
             "number": "MH2-204",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "8e429069-85b3-5b3d-8bc9-9bd286b825b9"
           },
           {
             "set": "plst",
             "number": "OGW-89",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "9ff2dc1b-90d3-5a67-b3ca-74428efb428d"
           },
           {
             "set": "plst",
             "number": "ORI-51",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "ce1b0912-f949-526d-a015-f97efc1b69a8"
           },
           {
             "set": "plst",
             "number": "PCA-24",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "7c571ee2-b297-5c56-9533-7f3a37136ad3"
           },
           {
             "set": "plst",
             "number": "RIX-174",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "aeec9bda-f586-5e89-9c4a-0b7f7b83be85"
           },
           {
             "set": "plst",
             "number": "RIX-88",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "7dd5b7ce-f49b-5420-8ab6-38aa79e58611"
           },
           {
             "set": "plst",
             "number": "SOI-43",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "fb26409f-f303-5f8e-b51a-87faebbaf1c2"
           },
           {
             "set": "plst",
             "number": "STX-67",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "79d3a2bf-47c2-5351-ac43-22a8923dff78"
           },
           {
             "set": "plst",
             "number": "THB-270",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "0404ff67-6bdc-5cbc-b657-b27582abfb24"
           },
           {
             "set": "plst",
             "number": "UMA-106",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "297f57b4-3340-5bd2-ae52-3492712ef28c"
           },
           {
             "set": "plst",
             "number": "W17-17",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "e54cc0a1-430e-5528-9b71-376ca6e7e2b6"
           },
           {
             "set": "plst",
             "number": "WAR-137",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "14b48f8e-1925-57de-8ddb-44b78a642be5"
           },
           {
             "set": "plst",
             "number": "WAR-138",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "8cb3d225-34af-56a9-b228-a771ca6cff82"
           },
           {
             "set": "plst",
             "number": "WAR-220",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "1607546b-b898-53f3-ba4a-0b8b3e9235b5"
           },
           {
             "set": "plst",
             "number": "XLN-217",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "3974efdf-210c-5a50-9157-5d3c14f2ba85"
           },
           {
             "set": "plst",
             "number": "XLN-33",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "f9efe4e3-5466-51a7-b4aa-07daae2bb87a"
           },
           {
             "set": "plst",
             "number": "ZNC-5",
-            "weight": 9,
+            "weight": 18,
             "foil": false,
             "uuid": "726f461b-f3a8-5d55-a20c-55519af4ea97"
           },
           {
             "set": "slx",
             "number": "1",
-            "weight": 58,
+            "weight": 116,
             "foil": false,
             "uuid": "219b0f63-c6f8-5c00-8b41-f54530f48560"
           },
           {
             "set": "slx",
             "number": "2",
-            "weight": 58,
+            "weight": 116,
             "foil": false,
             "uuid": "6ada1a53-c56a-5c5b-b3d1-b3011622980b"
           },
           {
             "set": "slx",
             "number": "3",
-            "weight": 58,
+            "weight": 116,
             "foil": false,
             "uuid": "6177af65-ef5a-5370-9b62-7f338d5a07c7"
           },
           {
             "set": "slx",
             "number": "4",
-            "weight": 58,
+            "weight": 116,
             "foil": false,
             "uuid": "0fe1a2c4-046f-59ce-90ea-361ca21c96da"
           },
           {
             "set": "slx",
             "number": "5",
-            "weight": 58,
+            "weight": 116,
             "foil": false,
             "uuid": "3304d506-59ce-51d4-9697-c372abed212d"
           },
           {
             "set": "slx",
             "number": "6",
-            "weight": 58,
+            "weight": 116,
             "foil": false,
             "uuid": "e03ec08a-bf72-5fdf-96ec-2bc51eb89991"
           },
           {
             "set": "slx",
             "number": "7",
-            "weight": 58,
+            "weight": 116,
             "foil": false,
             "uuid": "519d5d62-360f-5244-9e4b-f91a3ac044cf"
           },
           {
             "set": "slx",
             "number": "8",
-            "weight": 58,
+            "weight": 116,
             "foil": false,
             "uuid": "aeea7c38-3d01-57fb-abfd-3da205e0667d"
           },
           {
             "set": "slx",
             "number": "9a",
-            "weight": 58,
+            "weight": 116,
             "foil": false,
             "uuid": "5e61d37d-4aac-589f-b888-33433d4ae7f7"
           }
